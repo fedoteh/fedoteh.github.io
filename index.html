@@ -1,117 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fede Benavidez 👨🏻‍💻</title>
-  
-  <link href="./rsc/css/style.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Pacifico&family=Roboto+Slab&family=Spectral:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="icon" type="image" href="./rsc/img/logo.svg">
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4P2SK0V6YV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <title>Federico Benavidez | Site Reliability Engineer</title>
+  <meta name="description" content="Federico Benavidez, site reliability engineer in Argentina. Explore my work in IT operations, incident response and networking, and my Raspberry Pi Kubernetes cluster.">
+  <link rel="icon" type="image/svg+xml" href="./rsc/img/logo.svg">
+  <link rel="stylesheet" href="./rsc/css/style.css">
+  <script defer src="./rsc/scripts/main.js"></script>
 
-  gtag('config', 'G-4P2SK0V6YV');
-</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4P2SK0V6YV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4P2SK0V6YV');
+  </script>
+</head>
 
 <body>
-  
   <header>
-    <div class="content">
-      <div class="top-logo">
-        <img src="./rsc/img/black_logo.svg" width="50px" height="auto" alt="Personal Logo" id="logo">
-        <img src="./rsc/img/logo.svg" width="50px" height="auto" alt="Personal Logo" id="hoverlogo">
-      </div>
-      <nav class="desktop">
-        <ul>
-          <li><a href="#intro">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#connect">Connect</a></li>
-        </ul>
-      </nav>
-      <nav class="mobile">
-        <p>Burger placeholder</p>
-      </nav>
-    </div>
+    <nav class="wrap" aria-label="Main">
+      <a class="logo" href="#intro" aria-label="Federico Benavidez home">
+        <img src="./rsc/img/logo.svg" width="44" height="32" alt="">
+      </a>
+      <a href="#intro">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#connect">Connect</a>
+    </nav>
   </header>
-  
-  <main>
-    <div class="overlay">
-      <div class="banner">
-        <div class="text-wrapper">
-          <h1>Federico Benavidez’s Portfolio</h1>
-          <h2>Fullstack Engineering</h2><h2>DevSecOps enthusiast</h2><h2>IT Specialist</h2>
-        </div>        
-      </div>
-    </div>
 
-    <section class='intro'>
-      <article id="description">
-        <div class="heading">
-          <h3>> whoami</h3>
-          <img src="./rsc/img/80s Synthwave Horror-7.png" alt="Synthwave art by AI" width="150px" id="profile"></img>
+  <main class="wrap">
+    <section id="intro" aria-labelledby="name">
+      <div class="portrait">
+        <img src="./rsc/img/80s Synthwave Horror-7.png" width="512" height="512" alt="Illustrated portrait of Federico">
+      </div>
+      <div class="bio">
+        <div class="prompt" aria-hidden="true">&gt; whoami<span>_</span></div>
+        <h1 id="name">Federico Benavidez</h1>
+        <p class="role">Site Reliability Engineer at Mural</p>
+        <p>IT professional with over 12 years of experience in supporting and managing complex, scalable infrastructures for global companies. Bachelor's Degree in IT & Business Administration at Universidad de Palermo. Passionate about continuous learning.</p>
+        <div class="location">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.6"/>
+          </svg>
+          Córdoba, Argentina
         </div>
-        <hr>
-        <p>
-          I'm a IT professional from Buenos Aires, Argentina who counts with more than 10 years of experience working for global companies;
-          supporting and managing vast, diverse and complex infrastructures. Currently studying at the University of Palermo to get my Bachelor's 
-          Degree in IT & Business administration. I'm quite passionate about learning new things, lately more involved with DevSecOps practices,
-          and fullstack engineering.          
-        </p>    
-        <ul role="presentation">
-          <li><strong>Positions covered:</strong> IT Operations Manager, Incident Manager, Network Operations</li>
-          <li><strong>Industries:</strong> Real Estate, Insurtech, Services, Banking, Telecommunications</li>
-          <li><strong>Skills:</strong> Fullstack Engineering (PERN stack), Enterprise connectivity, Incident Response, Management.</li>
-          <li><strong>Languages:</strong> Spanish (native), English (C2), Portuguese (intermediate)</li>
-        </ul>      
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <article class="project">
+        <img src="./rsc/img/pi-cluster.svg" alt="" width="300" height="240">
+        <div>
+          <h3>Kubernetes on Raspberry Pi</h3>
+          <p>I built a cluster with kubeadm on three Raspberry Pi 5 boards. One runs the control plane and two run as workers. Argo CD deploys changes from Git, including updates to Pi-hole and my Telegram bot.</p>
+          <a class="external" href="https://github.com/fedoteh/k8s-on-raspberry-pi" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
       </article>
     </section>
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+        <a class="external" href="https://www.linkedin.com/in/fedebenavidez/" target="_blank" rel="noopener">View on LinkedIn</a>
+      </div>
 
-    <section class="group" id="projects">
-      <h3>Projects</h3>
-        <article>
-          <h4>Placeholder 1</h4>
-          <p>This is the description for my first project to be hosted on GitHub</p>
-        </article> 
-    </section>
-    
-    <section id='resume'>
-      <form method="get" action="./rsc/docs/Federico Benavidez — Resume (2023).pdf" target="_blank">
-        <button type="submit">Download Resume</button>
-      </form>
+      <!-- Add new roles at the top of this list. -->
+      <ol class="timeline">
+        <li>
+          <h3>Site Reliability Engineer</h3>
+          <p class="company">Mural</p>
+          <span class="dates">Jan 2025 – Present</span>
+        </li>
+        <li>
+          <h3>IT Operations Consultant</h3>
+          <p class="company">Elion</p>
+          <span class="dates">Apr 2023 – Apr 2025</span>
+          <p>I worked with Elion’s IT provider to keep teams informed during outages and planned changes.</p>
+        </li>
+        <li>
+          <h3>IT Operations Manager</h3>
+          <p class="company">Fully Ecosystem</p>
+          <span class="dates">Jul 2022 – Apr 2023</span>
+          <p>I led IT operations in Argentina and Brazil and designed a support model for Fully’s separation from its parent company.</p>
+        </li>
+        <li>
+          <h3>IT Infrastructure Operations Manager</h3>
+          <p class="company">PwC Argentina</p>
+          <span class="dates">Nov 2020 – Jun 2022</span>
+          <p>I led cloud migrations and hardware upgrades across Latin America and managed the region’s response to major incidents.</p>
+        </li>
+        <li>
+          <h3>Outage Specialist</h3>
+          <p class="company">EY</p>
+          <span class="dates">Jul 2016 – Sep 2020</span>
+          <p>In EY’s Global Outage Management Center, I coordinated teams across time zones to restore critical services.</p>
+        </li>
+        <li>
+          <h3>Network Support Level 3</h3>
+          <p class="company">EY</p>
+          <span class="dates">Nov 2014 – Jul 2016</span>
+          <p>I diagnosed escalated network issues involving DNS, load balancing, routing and switching.</p>
+        </li>
+        <li>
+          <h3>Infrastructure Support Level 2</h3>
+          <p class="company">EY</p>
+          <span class="dates">Jan 2014 – Nov 2014</span>
+          <p>I handled network, voice and security incidents as part of a global 24/7 support team.</p>
+        </li>
+        <li>
+          <h3>NOC Operator</h3>
+          <p class="company">ICBC</p>
+          <span class="dates">Sep 2013 – Dec 2013</span>
+          <p>I monitored the bank’s branch connections and troubleshot network failures.</p>
+        </li>
+        <li>
+          <h3>NOC Operator</h3>
+          <p class="company">Claro Argentina</p>
+          <span class="dates">Jan 2012 – Jul 2013</span>
+          <p>I supported enterprise networks for customers in the US and Latin America, troubleshooting VPN and MPLS connections.</p>
+        </li>
+      </ol>
+      <a class="resume" href="./rsc/docs/Federico Benavidez — Resume (2023).pdf" download>Download résumé (2023 PDF) <span aria-hidden="true">↓</span></a>
     </section>
 
-    <section class="group" id="connect">
-      <h3>Let’s connect</h3>
-      <ul role="presentation">
-        <li><a href="https://linkedin.com/in/fedebenavidez/" target="_blank" id="linkedn"><img src="./rsc/img/LI-In-Bug.png" height="50px" alt="Federico's LinkedIn profile"></a></li>
-        <li><a href="https://github.com/fedoteh/" target="_blank" id="github"><img src="./rsc/img/github-mark-white.svg" height="50px" alt="Federico's GitHub profile"></a></li>
-        <li><a href="mailto:fedebenavidez@live.com" target="_blank" id="contact"><img src="./rsc/img/mail.svg" height="50px" alt="Federico's email address"></a></li>
+    <section id="more" aria-labelledby="more-title">
+      <h2 id="more-title">More about me</h2>
+      <div class="background-grid">
+        <div>
+          <h3>Education</h3>
+          <div class="degree">
+            <img src="./rsc/img/universidad-de-palermo.png" width="76" height="76" alt="">
+            <p>Licentiate Degree in IT &amp; Business Administration
+              <a href="https://www.palermo.edu/" target="_blank" rel="noopener">Universidad de Palermo (UP)</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="technologies">
+          <h3>Technologies</h3>
+          <dl>
+            <dt>Cloud</dt><dd>Azure &amp; AWS</dd>
+            <dt><abbr title="Infrastructure as Code">IaC</abbr></dt><dd>Terraform</dd>
+            <dt>Orchestration</dt><dd>Kubernetes</dd>
+            <dt>Programming</dt><dd>TypeScript</dd>
+            <dt>API development frameworks</dt><dd>NestJS</dd>
+            <dt>Observability</dt><dd>Datadog</dd>
+          </dl>
+        </div>
+
+        <div>
+          <h3>Languages</h3>
+          <dl>
+            <dt>Spanish</dt><dd>Native</dd>
+            <dt>English</dt><dd>C2</dd>
+            <dt>Portuguese</dt><dd>Intermediate</dd>
+          </dl>
+        </div>
+      </div>
+
+      <h3>Certs</h3>
+      <a class="current-cert" href="https://www.credly.com/badges/1384448f-be4f-4879-8c3a-fb303a2edc50/linked_in_profile" target="_blank" rel="noopener">
+        <img src="./rsc/img/terraform-associate.png" width="112" height="112" alt="">
+        <div>
+          <span class="status">Current</span>
+          <strong>HashiCorp Certified: Terraform Associate (003)</strong>
+          <span class="cert-dates">
+            <span>Issued <time datetime="2025-03-02">Mar 2, 2025</time></span>
+            <span>Expires <time datetime="2027-03-02">Mar 2, 2027</time></span>
+          </span>
+        </div>
+        <span class="external">Verify on Credly</span>
+      </a>
+      <h4>Earlier certifications</h4>
+      <ul class="certs">
+        <li>
+          <span>Cisco Certified Network Associate (CCNA)</span>
+          <span>Cisco</span>
+          <span><time datetime="2011-12">Dec 2011</time> – <time datetime="2014-12">Dec 2014</time></span>
+        </li>
       </ul>
     </section>
   </main>
 
-  <footer>
-    <div class="content">
-      <div id="copyright">
-        <span id="author">© Federico Benavidez</span>
-        <span id="year"></span>
-      </div>
-      <div id="easter-egg">    
-        <img src="./rsc/img/fsociety_white.png" alt="f society" width="auto" height="30px" id="fsociety">
-        <a href="https://www.youtube.com/watch?v=NLb6h_7NAW0" target="_blank" id="hellofriend">hellofriend.mov</a>
-      </div>
+  <footer class="wrap" id="connect">
+    <div class="links">
+      <a href="https://www.linkedin.com/in/fedebenavidez/" target="_blank" rel="noopener"><img src="./rsc/img/LI-In-Bug.png" height="21" alt="">LinkedIn</a>
+      <a href="https://github.com/fedoteh/" target="_blank" rel="noopener"><img src="./rsc/img/github-mark-white.svg" height="21" alt="">GitHub</a>
+      <a href="mailto:fedebenavidez@live.com"><img src="./rsc/img/mail.svg" height="22" alt="">Email</a>
+    </div>
+    <div class="signature">
+      <a id="easter-egg" href="https://www.youtube.com/watch?v=NLb6h_7NAW0" target="_blank" rel="noopener">
+        <img src="./rsc/img/fsociety_white.png" alt="f society" width="30" height="30">
+        <span>hellofriend.mov</span>
+      </a>
+      <span>© <span id="year"></span> Federico Benavidez</span>
     </div>
   </footer>
-  <script src="./rsc/scripts/main.js"></script>
 </body>
 </html>

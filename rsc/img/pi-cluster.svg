@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" fill="none" stroke-linejoin="round">
+  <title>Three Raspberry Pi boards stacked on brass spacers</title>
+  <defs>
+    <linearGradient id="pcb" x2="1" y2="1">
+      <stop stop-color="#1e736c"/>
+      <stop offset="1" stop-color="#103b46"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="1" y2="1">
+      <stop stop-color="#d4e5f4"/>
+      <stop offset="1" stop-color="#8497b7"/>
+    </linearGradient>
+    <g id="usb">
+      <path fill="url(#metal)" d="m0 0-24-11 20-9 24 11Z"/>
+      <path fill="#7583a2" d="m0 0-24-11v19L0 19Z"/>
+      <path fill="#50617e" d="M0 0l20-9v19L0 19Z"/>
+      <path fill="#0b192b" d="m3 2 14-6v5L3 7Zm0 8 14-6v5L3 15Z"/>
+    </g>
+    <g id="board">
+      <path fill="#092d34" stroke="#4aa69b" d="M27 58v7l150 66 96-42v-7"/>
+      <g transform="matrix(1 .44 -1 .44 123 16)">
+        <rect width="150" height="96" rx="5" fill="url(#pcb)" stroke="#83e9cf" stroke-width="2"/>
+        <g stroke="#5ab7a6" stroke-width="1.2">
+          <path d="M15 24h36l7 7h34l12 12h29M15 28h32l8 8h33l12 12h33M23 32v18l17 17h60l9 9h30M18 32v20l19 19h58l9 9h35"/>
+          <path d="M76 46h34l15-15h15M15 55l21 21h43l8 8h42M10 56l23 23h39l8 8h45"/>
+        </g>
+        <path stroke="#142339" stroke-width="15" d="M16 10h87"/>
+        <path stroke="#ffd397" stroke-width="10" stroke-dasharray="2 3" d="M18 10h85"/>
+        <g fill="#16253a" stroke="#8ba8b3">
+          <rect x="17" y="36" width="20" height="16" rx="2"/>
+          <rect x="48" y="29" width="38" height="33" rx="3"/>
+          <rect x="92" y="53" width="19" height="13" rx="1"/>
+        </g>
+        <rect x="53" y="33" width="28" height="24" fill="url(#metal)" rx="2"/>
+        <path stroke="#54667f" stroke-width="3" stroke-dasharray="2 2" d="M57 43h21M57 48h21"/>
+        <g fill="#ffcb84" stroke="#122a3d" stroke-width="2">
+          <circle cx="8" cy="8" r="4"/>
+          <circle cx="8" cy="88" r="4"/>
+          <circle cx="111" cy="88" r="4"/>
+          <circle cx="111" cy="8" r="4"/>
+        </g>
+      </g>
+      <use href="#usb" x="185" y="102"/>
+      <use href="#usb" x="214" y="89"/>
+      <use href="#usb" x="243" y="76"/>
+      <path stroke="#a1b6cd" stroke-width="8" d="m42 63 18 8m14 6 12 5m8 4 12 5"/>
+      <circle cx="156" cy="110" r="3" fill="#ff7ca9"/>
+      <circle cx="165" cy="114" r="3" fill="#8bffb5"/>
+    </g>
+    <g id="spacers" stroke-width="6" stroke="#c69869">
+      <path d="M43 58v48m103-3v48m80-93v48"/>
+    </g>
+  </defs>
+  <use href="#board" y="100"/>
+  <use href="#spacers" y="50"/>
+  <use href="#board" y="50"/>
+  <use href="#spacers"/>
+  <use href="#board"/>
+</svg>
